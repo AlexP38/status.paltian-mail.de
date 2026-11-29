@@ -4,16 +4,16 @@
     "url": "https://cloud.paltian.net",
     "icon": "https://icons.duckduckgo.com/ip3/cloud.paltian.net.ico",
     "slug": "start-up-cloud",
-    "status": "down",
-    "uptime": "98.45%",
-    "uptimeDay": "94.51%",
-    "uptimeWeek": "99.22%",
-    "uptimeMonth": "98.11%",
-    "uptimeYear": "98.47%",
+    "status": "up",
+    "uptime": "98.44%",
+    "uptimeDay": "92.89%",
+    "uptimeWeek": "98.98%",
+    "uptimeMonth": "98.06%",
+    "uptimeYear": "98.46%",
     "time": 1098,
-    "timeDay": 313,
-    "timeWeek": 1173,
-    "timeMonth": 1156,
+    "timeDay": 637,
+    "timeWeek": 1147,
+    "timeMonth": 1150,
     "timeYear": 1096,
     "dailyMinutesDown": {
       "2025-11-30": 109,
@@ -85,7 +85,7 @@
       "2026-10-21": 240,
       "2026-11-04": 467,
       "2026-11-13": 282,
-      "2026-11-29": 79
+      "2026-11-29": 102
     }
   },
   {
