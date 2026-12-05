@@ -99,7 +99,7 @@
     "uptimeYear": "99.54%",
     "time": 1049,
     "timeDay": 647,
-    "timeWeek": 853,
+    "timeWeek": 785,
     "timeMonth": 825,
     "timeYear": 1029,
     "dailyMinutesDown": {
@@ -129,7 +129,7 @@
     "uptimeYear": "99.75%",
     "time": 124,
     "timeDay": 107,
-    "timeWeek": 117,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -160,7 +160,7 @@
     "uptimeYear": "99.78%",
     "time": 124,
     "timeDay": 107,
-    "timeWeek": 116,
+    "timeWeek": 120,
     "timeMonth": 120,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -190,7 +190,7 @@
     "uptimeYear": "99.79%",
     "time": 125,
     "timeDay": 106,
-    "timeWeek": 116,
+    "timeWeek": 119,
     "timeMonth": 119,
     "timeYear": 125,
     "dailyMinutesDown": {
@@ -219,7 +219,7 @@
     "uptimeYear": "99.79%",
     "time": 124,
     "timeDay": 108,
-    "timeWeek": 117,
+    "timeWeek": 121,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -248,7 +248,7 @@
     "uptimeYear": "99.86%",
     "time": 124,
     "timeDay": 106,
-    "timeWeek": 116,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -270,7 +270,7 @@
     "uptimeYear": "99.86%",
     "time": 124,
     "timeDay": 107,
-    "timeWeek": 117,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -286,13 +286,13 @@
     "slug": "smtp-paltian-mail-de-25-i-pv4",
     "status": "down",
     "uptime": "98.83%",
-    "uptimeDay": "98.54%",
-    "uptimeWeek": "97.96%",
-    "uptimeMonth": "88.56%",
-    "uptimeYear": "98.77%",
+    "uptimeDay": "94.72%",
+    "uptimeWeek": "97.42%",
+    "uptimeMonth": "88.44%",
+    "uptimeYear": "98.76%",
     "time": 124,
     "timeDay": 112,
-    "timeWeek": 118,
+    "timeWeek": 123,
     "timeMonth": 121,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -325,7 +325,7 @@
       "2026-11-26": 521,
       "2026-11-28": 104,
       "2026-12-03": 184,
-      "2026-12-05": 21
+      "2026-12-05": 76
     }
   },
   {
@@ -334,14 +334,14 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-paltian-mail-de-25-i-pv6",
     "status": "down",
-    "uptime": "98.90%",
-    "uptimeDay": "98.97%",
-    "uptimeWeek": "98.08%",
-    "uptimeMonth": "88.77%",
-    "uptimeYear": "98.84%",
+    "uptime": "98.89%",
+    "uptimeDay": "95.15%",
+    "uptimeWeek": "97.55%",
+    "uptimeMonth": "88.64%",
+    "uptimeYear": "98.83%",
     "time": 125,
     "timeDay": 115,
-    "timeWeek": 119,
+    "timeWeek": 123,
     "timeMonth": 121,
     "timeYear": 125,
     "dailyMinutesDown": {
@@ -371,7 +371,7 @@
       "2026-11-26": 514,
       "2026-11-28": 98,
       "2026-12-03": 177,
-      "2026-12-05": 15
+      "2026-12-05": 70
     }
   },
   {
@@ -387,7 +387,7 @@
     "uptimeYear": "99.78%",
     "time": 124,
     "timeDay": 106,
-    "timeWeek": 117,
+    "timeWeek": 121,
     "timeMonth": 120,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -418,7 +418,7 @@
     "uptimeYear": "99.80%",
     "time": 124,
     "timeDay": 107,
-    "timeWeek": 116,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -448,7 +448,7 @@
     "uptimeYear": "99.81%",
     "time": 124,
     "timeDay": 108,
-    "timeWeek": 117,
+    "timeWeek": 120,
     "timeMonth": 120,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -477,7 +477,7 @@
     "uptimeYear": "99.82%",
     "time": 124,
     "timeDay": 106,
-    "timeWeek": 116,
+    "timeWeek": 119,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -498,14 +498,14 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx-paltian-mail-de-25-i-pv4",
     "status": "down",
-    "uptime": "98.92%",
-    "uptimeDay": "99.38%",
-    "uptimeWeek": "98.20%",
-    "uptimeMonth": "88.98%",
-    "uptimeYear": "98.86%",
+    "uptime": "98.91%",
+    "uptimeDay": "95.57%",
+    "uptimeWeek": "97.67%",
+    "uptimeMonth": "88.85%",
+    "uptimeYear": "98.85%",
     "time": 124,
     "timeDay": 115,
-    "timeWeek": 119,
+    "timeWeek": 123,
     "timeMonth": 121,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -533,7 +533,7 @@
       "2026-11-26": 508,
       "2026-11-28": 92,
       "2026-12-03": 171,
-      "2026-12-05": 9
+      "2026-12-05": 64
     }
   },
   {
@@ -542,14 +542,14 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx-paltian-mail-de-25-i-pv6",
     "status": "down",
-    "uptime": "98.94%",
-    "uptimeDay": "99.81%",
-    "uptimeWeek": "98.32%",
-    "uptimeMonth": "89.19%",
-    "uptimeYear": "98.88%",
+    "uptime": "98.93%",
+    "uptimeDay": "95.99%",
+    "uptimeWeek": "97.79%",
+    "uptimeMonth": "89.06%",
+    "uptimeYear": "98.87%",
     "time": 125,
     "timeDay": 112,
-    "timeWeek": 118,
+    "timeWeek": 123,
     "timeMonth": 121,
     "timeYear": 125,
     "dailyMinutesDown": {
@@ -577,7 +577,7 @@
       "2026-11-26": 502,
       "2026-11-28": 86,
       "2026-12-03": 165,
-      "2026-12-05": 3
+      "2026-12-05": 58
     }
   },
   {
@@ -593,7 +593,7 @@
     "uptimeYear": "99.86%",
     "time": 124,
     "timeDay": 107,
-    "timeWeek": 117,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -616,7 +616,7 @@
     "uptimeYear": "99.86%",
     "time": 124,
     "timeDay": 107,
-    "timeWeek": 117,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -639,7 +639,7 @@
     "uptimeYear": "99.86%",
     "time": 124,
     "timeDay": 107,
-    "timeWeek": 116,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -662,7 +662,7 @@
     "uptimeYear": "99.86%",
     "time": 124,
     "timeDay": 105,
-    "timeWeek": 116,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -685,7 +685,7 @@
     "uptimeYear": "99.87%",
     "time": 124,
     "timeDay": 107,
-    "timeWeek": 116,
+    "timeWeek": 120,
     "timeMonth": 120,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -707,7 +707,7 @@
     "uptimeYear": "99.88%",
     "time": 124,
     "timeDay": 105,
-    "timeWeek": 117,
+    "timeWeek": 120,
     "timeMonth": 119,
     "timeYear": 124,
     "dailyMinutesDown": {
