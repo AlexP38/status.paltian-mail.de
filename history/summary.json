@@ -7,7 +7,7 @@
     "status": "up",
     "uptime": "98.47%",
     "uptimeDay": "97.75%",
-    "uptimeWeek": "99.39%",
+    "uptimeWeek": "99.58%",
     "uptimeMonth": "99.05%",
     "uptimeYear": "98.50%",
     "time": 1098,
@@ -288,9 +288,9 @@
     "status": "down",
     "uptime": "98.78%",
     "uptimeDay": "80.40%",
-    "uptimeWeek": "95.04%",
-    "uptimeMonth": "87.89%",
-    "uptimeYear": "98.72%",
+    "uptimeWeek": "94.85%",
+    "uptimeMonth": "87.85%",
+    "uptimeYear": "98.71%",
     "time": 124,
     "timeDay": 141,
     "timeWeek": 129,
@@ -327,7 +327,7 @@
       "2026-11-28": 104,
       "2026-12-03": 184,
       "2026-12-05": 295,
-      "2026-12-06": 21
+      "2026-12-06": 40
     }
   },
   {
@@ -336,10 +336,10 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-paltian-mail-de-25-i-pv6",
     "status": "down",
-    "uptime": "98.85%",
+    "uptime": "98.84%",
     "uptimeDay": "80.82%",
-    "uptimeWeek": "95.22%",
-    "uptimeMonth": "88.11%",
+    "uptimeWeek": "95.03%",
+    "uptimeMonth": "88.07%",
     "uptimeYear": "98.78%",
     "time": 125,
     "timeDay": 140,
@@ -374,7 +374,7 @@
       "2026-11-28": 98,
       "2026-12-03": 177,
       "2026-12-05": 289,
-      "2026-12-06": 15
+      "2026-12-06": 34
     }
   },
   {
@@ -503,9 +503,9 @@
     "status": "down",
     "uptime": "98.87%",
     "uptimeDay": "81.24%",
-    "uptimeWeek": "95.40%",
-    "uptimeMonth": "88.33%",
-    "uptimeYear": "98.81%",
+    "uptimeWeek": "95.21%",
+    "uptimeMonth": "88.29%",
+    "uptimeYear": "98.80%",
     "time": 124,
     "timeDay": 140,
     "timeWeek": 130,
@@ -537,7 +537,7 @@
       "2026-11-28": 92,
       "2026-12-03": 171,
       "2026-12-05": 283,
-      "2026-12-06": 9
+      "2026-12-06": 28
     }
   },
   {
@@ -548,8 +548,8 @@
     "status": "down",
     "uptime": "98.89%",
     "uptimeDay": "81.66%",
-    "uptimeWeek": "95.58%",
-    "uptimeMonth": "88.55%",
+    "uptimeWeek": "95.40%",
+    "uptimeMonth": "88.51%",
     "uptimeYear": "98.83%",
     "time": 125,
     "timeDay": 140,
@@ -582,7 +582,7 @@
       "2026-11-28": 86,
       "2026-12-03": 165,
       "2026-12-05": 277,
-      "2026-12-06": 3
+      "2026-12-06": 22
     }
   },
   {
