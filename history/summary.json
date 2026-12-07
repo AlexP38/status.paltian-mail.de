@@ -13,7 +13,7 @@
     "time": 1098,
     "timeDay": 967,
     "timeWeek": 1110,
-    "timeMonth": 1101,
+    "timeMonth": 1107,
     "timeYear": 1099,
     "dailyMinutesDown": {
       "2025-12-11": 182,
@@ -101,8 +101,8 @@
     "time": 1049,
     "timeDay": 1127,
     "timeWeek": 858,
-    "timeMonth": 837,
-    "timeYear": 1028,
+    "timeMonth": 842,
+    "timeYear": 1029,
     "dailyMinutesDown": {
       "2025-12-29": 88,
       "2026-02-13": 22,
@@ -131,7 +131,7 @@
     "time": 124,
     "timeDay": 154,
     "timeWeek": 126,
-    "timeMonth": 121,
+    "timeMonth": 122,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -162,7 +162,7 @@
     "time": 124,
     "timeDay": 152,
     "timeWeek": 126,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -192,7 +192,7 @@
     "time": 125,
     "timeDay": 154,
     "timeWeek": 126,
-    "timeMonth": 121,
+    "timeMonth": 122,
     "timeYear": 125,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -221,7 +221,7 @@
     "time": 124,
     "timeDay": 153,
     "timeWeek": 127,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -250,7 +250,7 @@
     "time": 124,
     "timeDay": 153,
     "timeWeek": 126,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-05-12": 32,
@@ -272,7 +272,7 @@
     "time": 124,
     "timeDay": 155,
     "timeWeek": 127,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-05-12": 31,
@@ -285,16 +285,16 @@
     "url": "smtp.paltian-mail.de",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-paltian-mail-de-25-i-pv4",
-    "status": "up",
+    "status": "down",
     "uptime": "98.69%",
-    "uptimeDay": "61.81%",
-    "uptimeWeek": "89.79%",
-    "uptimeMonth": "86.68%",
-    "uptimeYear": "98.62%",
+    "uptimeDay": "60.34%",
+    "uptimeWeek": "89.58%",
+    "uptimeMonth": "86.63%",
+    "uptimeYear": "98.61%",
     "time": 124,
     "timeDay": 156,
     "timeWeek": 133,
-    "timeMonth": 124,
+    "timeMonth": 125,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -327,7 +327,8 @@
       "2026-11-28": 104,
       "2026-12-03": 184,
       "2026-12-05": 295,
-      "2026-12-06": 550
+      "2026-12-06": 550,
+      "2026-12-07": 21
     }
   },
   {
@@ -335,16 +336,16 @@
     "url": "smtp.paltian-mail.de",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-paltian-mail-de-25-i-pv6",
-    "status": "up",
+    "status": "down",
     "uptime": "98.75%",
-    "uptimeDay": "62.23%",
-    "uptimeWeek": "89.97%",
-    "uptimeMonth": "86.90%",
+    "uptimeDay": "61.19%",
+    "uptimeWeek": "89.82%",
+    "uptimeMonth": "86.87%",
     "uptimeYear": "98.68%",
     "time": 125,
     "timeDay": 156,
     "timeWeek": 133,
-    "timeMonth": 124,
+    "timeMonth": 125,
     "timeYear": 125,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -374,7 +375,8 @@
       "2026-11-28": 98,
       "2026-12-03": 177,
       "2026-12-05": 289,
-      "2026-12-06": 544
+      "2026-12-06": 544,
+      "2026-12-07": 15
     }
   },
   {
@@ -391,7 +393,7 @@
     "time": 124,
     "timeDay": 152,
     "timeWeek": 126,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -422,7 +424,7 @@
     "time": 124,
     "timeDay": 152,
     "timeWeek": 126,
-    "timeMonth": 121,
+    "timeMonth": 122,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -452,7 +454,7 @@
     "time": 124,
     "timeDay": 153,
     "timeWeek": 126,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -481,7 +483,7 @@
     "time": 124,
     "timeDay": 152,
     "timeWeek": 125,
-    "timeMonth": 121,
+    "timeMonth": 122,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -500,17 +502,17 @@
     "url": "mx.paltian-mail.de",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx-paltian-mail-de-25-i-pv4",
-    "status": "up",
+    "status": "down",
     "uptime": "98.78%",
-    "uptimeDay": "62.65%",
-    "uptimeWeek": "90.15%",
-    "uptimeMonth": "87.12%",
+    "uptimeDay": "62.03%",
+    "uptimeWeek": "90.06%",
+    "uptimeMonth": "87.10%",
     "uptimeYear": "98.71%",
     "time": 125,
     "timeDay": 156,
     "timeWeek": 133,
-    "timeMonth": 124,
-    "timeYear": 124,
+    "timeMonth": 125,
+    "timeYear": 125,
     "dailyMinutesDown": {
       "2025-12-15": 40,
       "2026-02-03": 22,
@@ -537,7 +539,8 @@
       "2026-11-28": 92,
       "2026-12-03": 171,
       "2026-12-05": 283,
-      "2026-12-06": 538
+      "2026-12-06": 538,
+      "2026-12-07": 9
     }
   },
   {
@@ -545,16 +548,16 @@
     "url": "mx.paltian-mail.de",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx-paltian-mail-de-25-i-pv6",
-    "status": "up",
+    "status": "down",
     "uptime": "98.80%",
-    "uptimeDay": "63.07%",
-    "uptimeWeek": "90.33%",
-    "uptimeMonth": "87.35%",
+    "uptimeDay": "62.87%",
+    "uptimeWeek": "90.31%",
+    "uptimeMonth": "87.34%",
     "uptimeYear": "98.73%",
     "time": 126,
     "timeDay": 155,
     "timeWeek": 133,
-    "timeMonth": 124,
+    "timeMonth": 125,
     "timeYear": 126,
     "dailyMinutesDown": {
       "2025-12-15": 40,
@@ -582,7 +585,8 @@
       "2026-11-28": 86,
       "2026-12-03": 165,
       "2026-12-05": 277,
-      "2026-12-06": 532
+      "2026-12-06": 532,
+      "2026-12-07": 3
     }
   },
   {
@@ -599,7 +603,7 @@
     "time": 124,
     "timeDay": 154,
     "timeWeek": 126,
-    "timeMonth": 121,
+    "timeMonth": 122,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-04-13": 43,
@@ -622,7 +626,7 @@
     "time": 124,
     "timeDay": 153,
     "timeWeek": 126,
-    "timeMonth": 121,
+    "timeMonth": 122,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-04-13": 43,
@@ -645,7 +649,7 @@
     "time": 124,
     "timeDay": 155,
     "timeWeek": 126,
-    "timeMonth": 121,
+    "timeMonth": 122,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-04-13": 43,
@@ -668,7 +672,7 @@
     "time": 124,
     "timeDay": 153,
     "timeWeek": 125,
-    "timeMonth": 121,
+    "timeMonth": 122,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-04-13": 43,
@@ -691,7 +695,7 @@
     "time": 124,
     "timeDay": 153,
     "timeWeek": 126,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-02-09": 19,
@@ -713,7 +717,7 @@
     "time": 124,
     "timeDay": 154,
     "timeWeek": 126,
-    "timeMonth": 121,
+    "timeMonth": 122,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-06-18": 534,
@@ -726,7 +730,7 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "paltian-mail-de-443-ssl",
     "status": "up",
-    "uptime": "96.26%",
+    "uptime": "96.27%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -762,7 +766,7 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "api-paltian-mail-de-ssl",
     "status": "up",
-    "uptime": "96.26%",
+    "uptime": "96.27%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -798,7 +802,7 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "caldav-paltian-mail-de-ssl",
     "status": "up",
-    "uptime": "96.26%",
+    "uptime": "96.27%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -834,7 +838,7 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "carddav-paltian-mail-de-ssl",
     "status": "up",
-    "uptime": "96.26%",
+    "uptime": "96.27%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -888,7 +892,7 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "checkout-paltian-mail-de-ssl",
     "status": "up",
-    "uptime": "96.27%",
+    "uptime": "96.28%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
