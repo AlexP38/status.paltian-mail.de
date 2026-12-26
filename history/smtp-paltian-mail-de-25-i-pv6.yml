@@ -1,7 +1,7 @@
 url: smtp.paltian-mail.de
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-26T16:45:26.342Z
+status: up
+code: 200
+responseTime: 125
+lastUpdated: 2026-12-26T20:22:16.338Z
 startTime: 2025-11-14T17:02:09.775Z
 generator: Upptime <https://github.com/upptime/upptime>
